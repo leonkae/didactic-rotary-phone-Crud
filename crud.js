@@ -1,6 +1,6 @@
 // CRUD operations in MongoDB using Node.js
 
-
+// collection name : users
 // Create insertOne and insertMany
 await db.collection("users").insertOne({
     name: "person",
